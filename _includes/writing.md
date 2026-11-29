@@ -1,3 +1,8 @@
+22 nov '26
+: [How Does an LLM Answer Several People at Once?](https://alexandrebak.substack.com/p/how-does-an-llm-answer-several-people)
+  *How the simplest form of batching makes serving several users faster, and where it starts wasting time*
+
+
 25 oct '26
 : [Where the time goes when you train your model](https://alexandrebak.substack.com/p/where-the-time-goes-when-you-train)
   *An exploration of profiling and optimizing model training*
